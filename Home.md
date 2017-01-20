@@ -1,4 +1,4 @@
-Welcome to the OLIO wiki!
+Olio-ohjelmointia
 
 |Tehtävä | Classit |
 |:-------|--------:|
